@@ -1,0 +1,346 @@
+lux-coatings/
+├── index.html
+├── services.html
+├── gallery.html
+├── contact.html
+├── css/style.css
+├── js/main.js
+└── assets/
+    ├── logo.svg
+    ├── hero-garage.jpg
+    └── flake-samples.jpg
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Lux Coatings | Polyaspartic Garage Floors</title>
+  <meta name="description" content="Luxury polyaspartic garage floor coatings. One-day installation. Built to last.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <img src="assets/logo.svg" class="logo">
+  <nav>
+    <a href="services.html">Services</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html" class="cta">Free Quote</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Luxury Garage Floor Coatings</h1>
+  <p>Polyaspartic systems installed in one day</p>
+  <a href="contact.html" class="cta">Get Your Free Quote</a>
+</section>
+
+<section class="features">
+  <div>✔ One-Day Installation</div>
+  <div>✔ Moisture Resistant</div>
+  <div>✔ Lifetime Durability</div>
+  <div>✔ Luxury Flake Finishes</div>
+</section>
+
+<section class="about">
+  <h2>Why Lux Coatings?</h2>
+  <p>
+    Lux Coatings specializes in high-performance polyaspartic floor systems
+    designed for garages, commercial spaces, and industrial applications.
+  </p>
+</section>
+
+<footer>
+  © 2026 Lux Coatings · All Rights Reserved
+</footer>
+
+</body>
+</html>
+<h1>Our Services</h1>
+
+<ul class="services">
+  <li>Residential Garage Floors</li>
+  <li>Commercial & Industrial Coatings</li>
+  <li>Polyaspartic Moisture Barriers</li>
+  <li>Custom Flake Systems</li>
+  <li>Concrete Repair & Grinding</li>
+</ul>
+<h1>Recent Projects</h1>
+<p>Premium finishes built for real life.</p>
+
+<div class="gallery">
+  <div class="placeholder">Garage Project 1</div>
+  <div class="placeholder">Garage Project 2</div>
+  <div class="placeholder">Commercial Floor</div>
+</div>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: #111;
+  color: #eee;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header {
+  background: #000;
+  padding: 20px;
+}
+
+.logo {
+  height: 50px;
+}
+
+nav a {
+  color: #d4af37;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+.btn-gold {
+  background: #d4af37;
+  color: #000;
+  padding: 10px 20px;
+  border-radius: 4px;
+}
+
+.hero {
+  background: linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.7)),
+              url('../assets/garage.jpg') center/cover;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-content {
+  text-align: center;
+}
+
+.section {
+  padding: 80px 10%;
+  background: #111;
+}
+
+.section.dark {
+  background: #000;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #1a1a1a;
+  padding: 30px;
+  border-left: 4px solid #d4af37;
+}
+
+.process {
+  list-style: decimal;
+  max-width: 600px;
+  margin: auto;
+}
+
+.contact-form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+  margin-bottom: 15px;
+  padding: 12px;
+}
+
+.footer {
+  background: #000;
+  text-align: center;
+  padding: 20px;
+}
+<h1>Recent Projects</h1>
+<p>Premium finishes built for real life.</p>
+
+<div class="gallery">
+  <div class="placeholder">Garage Project 1</div>
+  <div class="placeholder">Garage Project 2</div>
+  <div class="placeholder">Commercial Floor</div>
+</div>
+<h1>Request a Free Quote</h1>
+
+<form id="quoteForm">
+  <input placeholder="Name" required>
+  <input placeholder="Email" required>
+  <input placeholder="Phone" required>
+  <textarea placeholder="Tell us about your project"></textarea>
+  <button>Submit</button>
+</form>
+<svg viewBox="0 0 600 220" xmlns="http://www.w3.org/2000/svg">
+  <rect width="100%" height="100%" fill="#0B0B0B"/>
+
+  <text x="50%" y="52%"
+        text-anchor="middle"
+        font-family="Playfair Display, serif"
+        font-size="104"
+        font-weight="600"
+        fill="#D4AF37"
+        letter-spacing="8">
+    LUX
+  </text>
+
+  <line x1="180" y1="135" x2="420" y2="135"
+        stroke="#D4AF37" stroke-width="2"/>
+
+  <text x="50%" y="168%"
+        text-anchor="middle"
+        font-family="Montserrat, sans-serif"
+        font-size="26"
+        fill="#D4AF37"
+        letter-spacing="6"
+        transform="translate(0,-120)">
+    COATINGS
+  </text>
+</svg>
+<svg viewBox="0 0 800 160" xmlns="http://www.w3.org/2000/svg">
+  <rect width="100%" height="100%" fill="#0B0B0B"/>
+
+  <text x="30%" y="55%"
+        font-family="Playfair Display, serif"
+        font-size="96"
+        fill="#D4AF37"
+        letter-spacing="6">
+    LUX
+  </text>
+
+  <text x="58%" y="58%"
+        font-family="Montserrat, sans-serif"
+        font-size="36"
+        fill="#D4AF37"
+        letter-spacing="4">
+    COATINGS
+  </text>
+</svg>
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="100" cy="100" r="96"
+          fill="#0B0B0B" stroke="#D4AF37" stroke-width="4"/>
+
+  <text x="50%" y="58%"
+        text-anchor="middle"
+        font-family="Playfair Display, serif"
+        font-size="72"
+        fill="#D4AF37"
+        letter-spacing="6">
+    LUX
+  </text>
+</svg>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+<svg viewBox="0 0 800 350" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="#0B0B0B"/>
+
+  <!-- Top ornament -->
+  <path d="M400 55
+           C360 20, 300 20, 270 55
+           C300 40, 350 40, 400 60
+           C450 40, 500 40, 530 55
+           C500 20, 440 20, 400 55 Z"
+        fill="#D4AF37"/>
+
+  <!-- Side flourishes -->
+  <path d="M190 175
+           C120 145, 120 235, 190 205
+           C165 205, 165 175, 190 175 Z"
+        fill="#D4AF37"/>
+
+  <path d="M610 175
+           C680 145, 680 235, 610 205
+           C635 205, 635 175, 610 175 Z"
+        fill="#D4AF37"/>
+
+  <!-- Main text -->
+  <text x="50%" y="58%"
+        text-anchor="middle"
+        font-family="Playfair Display, serif"
+        font-size="140"
+        font-weight="600"
+        letter-spacing="10"
+        fill="#D4AF37">
+    LUX
+  </text>
+
+  <!-- Divider -->
+  <line x1="260" y1="215" x2="540" y2="215"
+        stroke="#D4AF37"
+        stroke-width="3"/>
+
+  <!-- Bottom text -->
+  <text x="50%" y="75%"
+        text-anchor="middle"
+        font-family="Montserrat, sans-serif"
+        font-size="42"
+        letter-spacing="8"
+        fill="#D4AF37">
+    COATINGS
+  </text>
+</svg>
+<svg viewBox="0 0 800 350" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="100%" height="100%" fill="#0B0B0B"/>
+
+  <!-- Top ornament -->
+  <path d="M400 55
+           C360 20, 300 20, 270 55
+           C300 40, 350 40, 400 60
+           C450 40, 500 40, 530 55
+           C500 20, 440 20, 400 55 Z"
+        fill="#D4AF37"/>
+
+  <!-- Side flourishes -->
+  <path d="M190 175
+           C120 145, 120 235, 190 205
+           C165 205, 165 175, 190 175 Z"
+        fill="#D4AF37"/>
+
+  <path d="M610 175
+           C680 145, 680 235, 610 205
+           C635 205, 635 175, 610 175 Z"
+        fill="#D4AF37"/>
+
+  <!-- Main text -->
+  <text x="50%" y="58%"
+        text-anchor="middle"
+        font-family="Playfair Display, serif"
+        font-size="140"
+        font-weight="600"
+        letter-spacing="10"
+        fill="#D4AF37">
+    LUX
+  </text>
+
+  <!-- Divider -->
+  <line x1="260" y1="215" x2="540" y2="215"
+        stroke="#D4AF37"
+        stroke-width="3"/>
+
+  <!-- Bottom text -->
+  <text x="50%" y="75%"
+        text-anchor="middle"
+        font-family="Montserrat, sans-serif"
+        font-size="42"
+        letter-spacing="8"
+        fill="#D4AF37">
+    COATINGS
+  </text>
+</svg>
